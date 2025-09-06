@@ -1,7 +1,18 @@
-test_dict = {'Codingal': 3, 'is': 2, 'best': 2, 'for': 2, 'Coding': 1}
-print(test_dict)
-value = input("Enter the value you want to check: ")
-if value in test_dict:
-    print("Frequency of", value, "is", test_dict[value])
-else:
-    print("Value not found in dictionary")
+my_set = {1, 2, 3}
+print(my_set)
+
+my_set = {1.0, "Hello", (1, 2, 3)}
+print(my_set)
+
+my_set = {1, 2, 3, 4, 3, 2}
+print(my_set)
+
+my_set = set([1, 2, 3, 2])
+print(my_set, "\n")
+
+num_set = set([0, 1, 3, 4, 5])
+print("Original set:")
+print(num_set)
+num_set.pop()
+print("After removing the first element from the said set:")
+print(num_set, "\n")
